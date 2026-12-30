@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "keemy-mcp": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/keemy-mcp/dist/src/server.js"
+      ],
+      "env": {
+        "KEEMY_CAPABILITIES": "creative.brief.read,knowledge.principles.read,workflow.plan.read"
+      }
+    }
+  }
+}
