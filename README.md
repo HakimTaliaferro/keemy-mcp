@@ -8,7 +8,7 @@ Created by Hakim Taliaferro ([@docsurreal](https://github.com/docsurreal)). Deve
 
 ## Status
 
-Early development. The local server and three initial MCP surfaces are implemented on the review branch; the art and print tools below are proposed, not available yet. No production service is deployed.
+Early development. The local server and three initial MCP surfaces are implemented in the repository; the art and print tools below are proposed, not available yet. No production service is deployed.
 
 ## KEEMY-MCP-001
 
@@ -56,6 +56,7 @@ These are roadmap proposals, not implemented features or release commitments.
 
 - `npm run typecheck` checks TypeScript.
 - `npm test` builds, then runs unit and stdio integration tests.
+- See the [changelog](CHANGELOG.md) for development milestones.
 - See [architecture](docs/architecture.md) for scope, constraints and acceptance criteria.
 
 Licensed under the [MIT License](LICENSE). Changes go through branches and review before owner-approved merge. The package is not published to npm.
