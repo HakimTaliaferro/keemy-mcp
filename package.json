@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Local-first creative workflow MCP server",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": ">=22"
   },
@@ -22,5 +22,6 @@
     "@modelcontextprotocol/client": "^2.0.0",
     "@types/node": "^22.0.0",
     "typescript": "^5.8.0"
-  }
+  },
+  "author": "Hakim Taliaferro (Doc Surreal)"
 }

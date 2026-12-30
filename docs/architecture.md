@@ -10,7 +10,11 @@ The local process owner grants capabilities through its environment. This is pro
 
 ## Intent
 
-Establish a minimal foundation for tools, resources, prompts, capability contracts and future human-to-agent handoffs. The first service is deliberately independent of Surrealium infrastructure; integration with Open Ghost and Surrealium is future work.
+Establish a minimal foundation for tools, resources, prompts, capability contracts and future human-to-agent handoffs. The first service is deliberately independent of external infrastructure and builds on the creative and technical practice of Doc Surreal. This repository is the source of truth for its public interfaces and documentation. No external integration is implied.
+
+## Proposed next tools
+
+Halftone image processing, color contrast checking, and print-readiness inspection are candidate tools for a future reviewed implementation. They are not part of KEEMY-MCP-001.
 
 ## Acceptance criteria
 
@@ -19,7 +23,7 @@ Establish a minimal foundation for tools, resources, prompts, capability contrac
 - Explicitly granted requests succeed; ungranted operations are denied.
 - Invalid brief input is rejected; unknown capability names prevent startup.
 - No outbound calls, secrets, filesystem writes, subprocess execution from tools or autonomous actions.
-- Review dependency audit, package-lock generation, license selection and client configuration before release.
+- Review the dependency audit, committed lockfile, MIT license and client configuration before release.
 
 ## Out of scope
 
